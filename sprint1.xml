@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="sprint1" preserve-order="true">
+    <parameter name="browsername" value="fr"/>
+    <!-- -->
+<!--    <test name="Register User">-->
+<!--        <classes>-->
+<!--            <class name="testcases.TC01_HomePage">-->
+<!--                <methods>-->
+<!--                    <include name="verifyHomePageAndClickSignUpOrLogin_P"/>-->
+<!--                </methods>-->
+<!--            </class>-->
+<!--            <class name="testcases.TC02_SignUpOrLoginPage">-->
+<!--                <methods>-->
+<!--                    <include name="verifySignupPageVisable"/>-->
+<!--                    <include name="isNewUserSignUpTextDisplayed_P"/>-->
+<!--                </methods>-->
+<!--            </class>-->
+<!--            <class name="testcases.TC03_RegisterAccountInformationPage">-->
+<!--                <methods>-->
+<!--                    <include name="verifyAccountInformationSectionVisible"/>-->
+<!--                    <include name="fillAndSubmitRegistrationForm"/>-->
+<!--                </methods>-->
+<!--            </class>-->
+<!--            <class name="testcases.TC04_AccountCreatedPage">-->
+<!--                <methods>-->
+<!--                    <include name="verifyAccountCreatedAndClickContinue"/>-->
+<!--                </methods>-->
+<!--            </class>-->
+<!--            <class name="testcases.TC05_DeleteAccountPage">-->
+<!--                <methods>-->
+<!--                    <include name="verifyAccountDeletedAndClickContinue"/>-->
+<!--                </methods>-->
+<!--            </class>-->
+<!--        </classes>-->
+<!--    </test>-->
+
+
+<!--    <test name="Login User with correct email and password">-->
+<!--        <classes>-->
+<!--            <class name="testcases.TC01_HomePage">-->
+<!--                <methods>-->
+<!--                    <include name="verifyHomePageAndClickSignUpOrLogin_P"/>-->
+<!--                </methods>-->
+<!--            </class>-->
+<!--            <class name="testcases.TC02_SignUpOrLoginPage">-->
+<!--                <methods>-->
+<!--                    <include name="verifySignupPageVisable"/>-->
+<!--                    <include name="loginWithValidData_P"/>-->
+<!--                </methods>-->
+<!--            </class>-->
+<!--        </classes>-->
+<!--    </test>-->
+
+
+<!--        <test name="Login User with incorrect email and password">-->
+<!--            <classes>-->
+<!--                <class name="testcases.TC01_HomePage">-->
+<!--                    <methods>-->
+<!--                        <include name="verifyHomePageAndClickSignUpOrLogin_P"/>-->
+<!--                    </methods>-->
+<!--                </class>-->
+<!--                <class name="testcases.TC02_SignUpOrLoginPage">-->
+<!--                    <methods>-->
+<!--                        <include name="verifySignupPageVisable"/>-->
+<!--                        <include name="loginWithInvalidData_N"/>-->
+<!--                    </methods>-->
+<!--                </class>-->
+<!--            </classes>-->
+<!--        </test>-->
+
+    <test name="Test Case 4: Logout User">
+        <classes>
+            <class name="testcases.TC01_HomePage">
+                <methods>
+                    <include name="verifyHomePageAndClickSignUpOrLogin_P"/>
+                </methods>
+            </class>
+            <class name="testcases.TC02_SignUpOrLoginPage">
+                <methods>
+                    <include name="verifySignupPageVisable"/>
+                    <include name="loginWithValidDataAndLogout_P"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>
